@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Vote for Your Favorite Candidate</h2>
+    <div class="candidates">
+      <button onclick="vote('Alice')">Vote Alice</button>
+      <button onclick="vote('Bob')">Vote Bob</button>
+      <button onclick="vote('Charlie')">Vote Charlie</button>
+    </div>
+    <h3>Voting Results:</h3>
+    <ul id="results">
+      <li>Alice: <span id="Alice">0</span> votes</li>
+      <li>Bob: <span id="Bob">0</span> votes</li>
+      <li>Charlie: <span id="Charlie">0</span> votes</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
